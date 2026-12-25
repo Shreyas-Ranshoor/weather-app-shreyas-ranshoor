@@ -5,7 +5,7 @@ import os
 
 load_dotenv()
 
-#API_KEY = "8c96c2a183f8b0e3ad10ab0f5a8c9978"  # Replace with your actual API key
+
 API_KEY = os.getenv("WEATHER_API_KEY")  # Get the API key from environment variable
 
 st.set_page_config(page_title="My Weather App", page_icon="❄️")
